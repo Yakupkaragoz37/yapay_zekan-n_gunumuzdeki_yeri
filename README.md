@@ -1,0 +1,2 @@
+# yapay_zekan-n_gunumuzdeki_yeri
+yapay_zekanın_gunumuzdeki_yeri
